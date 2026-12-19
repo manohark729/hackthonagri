@@ -1,0 +1,220 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_x0020_Price,Max_x0020_Price,Modal_x0020_Price
+Telangana,Adilabad,Adilabad,Cotton,Cotton (Unginned),FAQ,30/09/2024,5600,7400,7100
+Telangana,Adilabad,Adilabad(Rythu Bazar),Brinjal,Brinjal,FAQ,30/09/2024,9000,9200,9000
+Telangana,Hyderabad,Gaddiannaram,Custard Apple (Sharifa),Custard Apple(Sharifa),Medium,30/09/2024,2500,2500,2500
+Telangana,Hyderabad,Gaddiannaram,Grapes,Black,Medium,30/09/2024,1500,6250,2500
+Telangana,Hyderabad,Gaddiannaram,Mango,Totapuri,Medium,30/09/2024,3000,10000,4000
+Telangana,Hyderabad,Gaddiannaram,Orange,Darjeeling,Medium,30/09/2024,250,4100,2100
+Telangana,Hyderabad,Gaddiannaram,Pineapple,Other,Medium,30/09/2024,560,3520,960
+Telangana,Hyderabad,Gudimalkapur,Banana - Green,Banana - Green,FAQ,30/09/2024,2000,3000,2500
+Telangana,Hyderabad,Gudimalkapur,Cauliflower,African Sarson,FAQ,30/09/2024,800,4000,2000
+Telangana,Hyderabad,Gudimalkapur,Chow Chow,Chow Chow,FAQ,30/09/2024,1200,1200,1200
+Telangana,Hyderabad,Gudimalkapur,Field Pea,Field Pea,FAQ,30/09/2024,2000,4500,3000
+Telangana,Hyderabad,Gudimalkapur,French Beans (Frasbean),French Beans (Frasbean),FAQ,30/09/2024,3000,5000,4000
+Telangana,Hyderabad,Gudimalkapur,Onion,1st Sort,FAQ,30/09/2024,2000,5200,3200
+Telangana,Hyderabad,Gudimalkapur,Ridgeguard(Tori),Other,FAQ,30/09/2024,1500,3000,2000
+Telangana,Hyderabad,Gudimalkapur,Tomato,Deshi,FAQ,30/09/2024,1000,5200,2400
+Telangana,Hyderabad,Mahboob Manison,Beetroot,Beetroot,FAQ,30/09/2024,1600,1800,1700
+Telangana,Hyderabad,Mahboob Manison,Ginger(Dry),Big/Thick,FAQ,30/09/2024,2500,11100,6100
+Telangana,Hyderabad,Mahboob Manison,Onion,1st Sort,FAQ,30/09/2024,4000,4800,4600
+Telangana,Hyderabad,Mahboob Manison,Tamarind Fruit,Chapathi,FAQ,30/09/2024,8000,10000,9000
+Telangana,Karimnagar,Karimnagar,Cabbage,Cabbage,FAQ,30/09/2024,1500,1800,1650
+Telangana,Karimnagar,Karimnagar,Carrot,Carrot,FAQ,30/09/2024,4300,4300,4300
+Telangana,Karimnagar,Karimnagar,Cluster beans,Cluster Beans,FAQ,30/09/2024,4000,5000,4500
+Telangana,Karimnagar,Peddapalli,Cotton,Cotton (Unginned),FAQ,30/09/2024,7020,7020,7020
+Telangana,Khammam,Burgampadu,Wood,Eucalyptus,FAQ,30/09/2024,390,440,420
+Telangana,Khammam,Charla,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2050,2200,2100
+Telangana,Mahbubnagar,Badepalli,Maize,Local,FAQ,30/09/2024,1589,2574,1589
+Telangana,Mahbubnagar,Gadwal(Lezza),Paddy(Dhan)(Common),Paddy,FAQ,30/09/2024,2000,2300,2200
+Telangana,Mahbubnagar,Nagarkurnool,Maize,Local,FAQ,30/09/2024,2123,2472,2123
+Telangana,Nalgonda,Aler,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2183,2183,2183
+Telangana,Nalgonda,Devarakonda,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Nalgonda,Huzumnagar(Garidepally),Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2320,2320,2320
+Telangana,Nalgonda,Miryalaguda,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Nalgonda,Neredcherla,Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2300,2300,2300
+Telangana,Nalgonda,Thungathurthy,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2203,2203,2203
+Telangana,Ranga Reddy,Chevella,Tomato,Deshi,FAQ,30/09/2024,1000,1000,1000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Bottle gourd,Bottle Gourd,FAQ,30/09/2024,1300,1300,1300
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Cucumbar(Kheera),Cucumbar,FAQ,30/09/2024,2100,2100,2100
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Leafy Vegetable,Leafy Vegetables,FAQ,30/09/2024,2000,2000,2000
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Bitter gourd,Bitter Gourd,FAQ,30/09/2024,4800,5200,5000
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Cabbage,Cabbage,FAQ,30/09/2024,4000,4400,4400
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Leafy Vegetable,Leafy Vegetables,FAQ,30/09/2024,2400,3200,2800
+Telangana,Warangal,Warangal,Banana,Banana - Ripe,Medium,30/09/2024,2500,2500,2500
+Telangana,Warangal,Warangal,Colacasia,Colacasia,FAQ,30/09/2024,3500,4000,3750
+Telangana,Warangal,Warangal,Orange,Orange,Large,30/09/2024,2000,2000,2000
+Telangana,Warangal,Warangal,Pineapple,Pine Apple,Medium,30/09/2024,2500,2500,2500
+Telangana,Warangal,Warangal,Pomegranate,Pomogranate,Small,30/09/2024,12000,12000,12000
+Telangana,Warangal,Warangal,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,30/09/2024,4500,5000,4750
+Telangana,Hyderabad,Gaddiannaram,Mousambi(Sweet Lime),Mousambi,Medium,30/09/2024,1200,4800,2100
+Telangana,Hyderabad,Gaddiannaram,Plum,Other,Medium,30/09/2024,2000,5700,2850
+Telangana,Hyderabad,Gaddiannaram,Water Melon,Other,Medium,30/09/2024,300,1000,400
+Telangana,Hyderabad,Gudimalkapur,Pumpkin,Other,FAQ,30/09/2024,800,1200,1000
+Telangana,Hyderabad,Mahboob Manison,Cucumbar(Kheera),Cucumbar,FAQ,30/09/2024,1300,1500,1400
+Telangana,Hyderabad,Mahboob Manison,Dry Chillies,1st Sort,FAQ,30/09/2024,13000,15000,14000
+Telangana,Hyderabad,Mahboob Manison,Potato,(Red Nanital),FAQ,30/09/2024,2900,3200,3000
+Telangana,Hyderabad,Mahboob Manison,Tomato,Deshi,FAQ,30/09/2024,2500,4000,3200
+Telangana,Karimnagar,Gangadhara,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2300,2300,2300
+Telangana,Karimnagar,Karimnagar,Capsicum,Capsicum,FAQ,30/09/2024,4000,4000,4000
+Telangana,Karimnagar,Karimnagar,Drumstick,Drumstick,FAQ,30/09/2024,5000,5000,5000
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,2300,2900,2600
+Telangana,Mahbubnagar,Alampur,Paddy(Dhan)(Common),Common,FAQ,30/09/2024,2000,2300,2200
+Telangana,Mahbubnagar,Badepalli,Jowar(Sorghum),Local,FAQ,30/09/2024,2119,2119,2119
+Telangana,Mahbubnagar,Devarakadra,Castor Seed,Castor seed,FAQ,30/09/2024,6071,6071,6071
+Telangana,Mahbubnagar,Mahbubnagar,Groundnut,Local,FAQ,30/09/2024,4670,5290,5290
+Telangana,Mahbubnagar,Wanaparthy town,Maize,Local,FAQ,30/09/2024,1831,2121,2070
+Telangana,Nalgonda,Suryapeta,Arhar (Tur/Red Gram)(Whole),Local,FAQ,30/09/2024,4502,9742,6422
+Telangana,Nalgonda,Suryapeta,Black Gram Dal (Urd Dal),Black Gram Dal,FAQ,30/09/2024,5193,6302,5193
+Telangana,Nalgonda,Suryapeta,Paddy(Dhan)(Common),HMT,FAQ,30/09/2024,2256,2929,2666
+Telangana,Nalgonda,Tirumalagiri,Arhar (Tur/Red Gram)(Whole),Local,FAQ,30/09/2024,7800,8239,8239
+Telangana,Nalgonda,Tirumalagiri,Paddy(Dhan)(Common),I.R. 64,FAQ,30/09/2024,1869,2173,2089
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Banana - Green,Banana - Green,FAQ,30/09/2024,900,900,900
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,3500,3500,3500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Drumstick,Drumstick,FAQ,30/09/2024,800,800,800
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,3600,4400,4000
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Cluster beans,Cluster Beans,FAQ,30/09/2024,5200,5600,5400
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Green Chilli,Green Chilly,FAQ,30/09/2024,3600,4400,4000
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Little gourd (Kundru),Other,FAQ,30/09/2024,4800,5200,5000
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Tomato,Deshi,FAQ,30/09/2024,5600,6000,5600
+Telangana,Warangal,Warangal,Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,1600,2000,1800
+Telangana,Warangal,Warangal,Brinjal,Brinjal,FAQ,30/09/2024,2500,3000,2750
+Telangana,Warangal,Warangal,Capsicum,Capsicum,FAQ,30/09/2024,5500,6000,5750
+Telangana,Warangal,Warangal,Carrot,Carrot,FAQ,30/09/2024,3000,3500,3250
+Telangana,Warangal,Warangal,Field Pea,Field Pea,FAQ,30/09/2024,4000,4500,4250
+Telangana,Warangal,Warangal,Orange,Orange,Medium,30/09/2024,1750,1750,1750
+Telangana,Warangal,Warangal,Pomegranate,Pomogranate,Large,30/09/2024,15000,15000,15000
+Telangana,Warangal,Warangal,Turmeric,Finger,FAQ,30/09/2024,10459,12137,12137
+Telangana,Adilabad,Adilabad(Rythu Bazar),Cauliflower,African Sarson,FAQ,30/09/2024,8000,8200,8000
+Telangana,Hyderabad,Gaddiannaram,Cherry,Other,Medium,30/09/2024,10000,20000,15000
+Telangana,Hyderabad,Gaddiannaram,Guava,Guava,Medium,30/09/2024,1500,4500,2000
+Telangana,Hyderabad,Gaddiannaram,Karbuja(Musk Melon),Karbhuja,Medium,30/09/2024,500,1500,800
+Telangana,Hyderabad,Gudimalkapur,Carrot,Carrot,FAQ,30/09/2024,1500,4000,2500
+Telangana,Hyderabad,Gudimalkapur,Green Chilli,Green Chilly,FAQ,30/09/2024,1200,4000,1800
+Telangana,Hyderabad,Gudimalkapur,Knool Khol,Knool Khol,FAQ,30/09/2024,1000,1000,1000
+Telangana,Hyderabad,Gudimalkapur,Potato,(Red Nanital),FAQ,30/09/2024,1500,3300,2500
+Telangana,Hyderabad,Gudimalkapur,Raddish,Other,FAQ,30/09/2024,1000,1000,1000
+Telangana,Hyderabad,Mahboob Manison,Bitter gourd,Bitter Gourd,FAQ,30/09/2024,3000,3000,3000
+Telangana,Hyderabad,Mahboob Manison,Bottle gourd,Bottle Gourd,FAQ,30/09/2024,400,400,400
+Telangana,Hyderabad,Mahboob Manison,Cabbage,Cabbage,FAQ,30/09/2024,1000,1500,1200
+Telangana,Hyderabad,Mahboob Manison,French Beans (Frasbean),French Beans (Frasbean),FAQ,30/09/2024,5000,6000,5500
+Telangana,Hyderabad,Mahboob Manison,Green Chilli,Green Chilly,FAQ,30/09/2024,1500,2000,1800
+Telangana,Karimnagar,Huzzurabad,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Karimnagar,Karimnagar,Ridgeguard(Tori),Other,FAQ,30/09/2024,4000,5000,4500
+Telangana,Karimnagar,Mallial(Cheppial),Maize,Deshi Red,FAQ,30/09/2024,2225,2225,2225
+Telangana,Karimnagar,Vemulawada,Paddy(Dhan)(Common),I.R. 64,FAQ,30/09/2024,2183,2203,2200
+Telangana,Khammam,Khammam,Cotton,Cotton (Unginned),FAQ,30/09/2024,5000,7600,7400
+Telangana,Khammam,Khammam,Dry Chillies,Red,FAQ,30/09/2024,12000,18500,17200
+Telangana,Mahbubnagar,Gadwal,Groundnut,Local,FAQ,30/09/2024,1816,6139,4169
+Telangana,Mahbubnagar,Mahbubnagar,Ragi (Finger Millet),Local,FAQ,30/09/2024,3969,3969,3969
+Telangana,Medak,Gajwel,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2200,2200,2200
+Telangana,Nalgonda,Devarkonda(Mallepalli),Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Nalgonda,Huzurnagar(Matampally),Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2320,2320,2320
+Telangana,Nalgonda,Kodad,Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2203,2203,2203
+Telangana,Nalgonda,Suryapeta,Groundnut,Local,FAQ,30/09/2024,2579,7489,6301
+Telangana,Nalgonda,Suryapeta,Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,1756,3206,2888
+Telangana,Nalgonda,Tirumalagiri,Green Gram (Moong)(Whole),Local,FAQ,30/09/2024,6000,7369,6885
+Telangana,Ranga Reddy,Chevella,Cabbage,Cabbage,FAQ,30/09/2024,1500,1500,1500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Beetroot,Beetroot,FAQ,30/09/2024,2800,2800,2800
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Bitter gourd,Bitter Gourd,FAQ,30/09/2024,3800,3800,3800
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Brinjal,Arkasheela Mattigulla,FAQ,30/09/2024,3500,3500,3500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Colacasia,Colacasia,FAQ,30/09/2024,3500,3500,3500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Field Pea,Field Pea,FAQ,30/09/2024,5500,5500,5500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),French Beans (Frasbean),French Beans (Frasbean),FAQ,30/09/2024,6000,6000,6000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Green Chilli,Green Chilly,FAQ,30/09/2024,2800,2800,2800
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Snakeguard,Other,FAQ,30/09/2024,1800,1800,1800
+Telangana,Ranga Reddy,Tanduru,Green Gram (Moong)(Whole),Ankola,FAQ,30/09/2024,6336,8155,7309
+Telangana,Ranga Reddy,Tanduru,Soyabean,Local,FAQ,30/09/2024,3829,4373,3951
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Ridgeguard(Tori),Other,FAQ,30/09/2024,5000,5600,5200
+Telangana,Warangal,Warangal,Apple,Simla,Large,30/09/2024,15000,15000,15000
+Telangana,Warangal,Warangal,Bitter gourd,Bitter Gourd,FAQ,30/09/2024,3500,4000,3750
+Telangana,Warangal,Warangal,Cluster beans,Cluster Beans,FAQ,30/09/2024,3500,4000,3750
+Telangana,Warangal,Warangal,Grapes,Black,Medium,30/09/2024,5000,5000,5000
+Telangana,Warangal,Warangal,Pomegranate,Pomogranate,Medium,30/09/2024,13000,13000,13000
+Telangana,Warangal,Warangal,Tomato,Tomato,FAQ,30/09/2024,2500,3000,2750
+Telangana,Adilabad,Adilabad(Rythu Bazar),Cabbage,Cabbage,FAQ,30/09/2024,6000,6200,6000
+Telangana,Hyderabad,Gaddiannaram,Apple,Simla,Medium,30/09/2024,1650,11100,5550
+Telangana,Hyderabad,Gaddiannaram,Papaya,Other,Medium,30/09/2024,1200,4000,2400
+Telangana,Hyderabad,Gaddiannaram,Pomegranate,Other,Medium,30/09/2024,1100,16500,3000
+Telangana,Hyderabad,Gudimalkapur,Beetroot,Beetroot,FAQ,30/09/2024,1000,1500,1200
+Telangana,Hyderabad,Gudimalkapur,Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,1200,2500,2000
+Telangana,Hyderabad,Gudimalkapur,Bottle gourd,Bottle Gourd,FAQ,30/09/2024,600,1200,900
+Telangana,Hyderabad,Gudimalkapur,Brinjal,Arkasheela Mattigulla,FAQ,30/09/2024,500,2000,1200
+Telangana,Hyderabad,Gudimalkapur,Cabbage,Cabbage,FAQ,30/09/2024,600,1000,800
+Telangana,Hyderabad,Gudimalkapur,Cluster beans,Cluster Beans,FAQ,30/09/2024,2000,3500,2500
+Telangana,Hyderabad,Gudimalkapur,Cucumbar(Kheera),Cucumbar,FAQ,30/09/2024,1000,2000,1500
+Telangana,Hyderabad,Gudimalkapur,Snakeguard,Other,FAQ,30/09/2024,1000,1000,1000
+Telangana,Hyderabad,Gudimalkapur,Sweet Potato,Hosur Green,FAQ,30/09/2024,1200,1200,1200
+Telangana,Hyderabad,Mahboob Manison,Onion,2nd Sort,FAQ,30/09/2024,1000,3500,2000
+Telangana,Karimnagar,Jammikunta,Cotton,Cotton (Unginned),FAQ,30/09/2024,6000,6700,6400
+Telangana,Karimnagar,Karimnagar,Beetroot,Beetroot,FAQ,30/09/2024,3000,3000,3000
+Telangana,Karimnagar,Karimnagar,Bhindi(Ladies Finger),Bhindi,FAQ,30/09/2024,1000,2000,1500
+Telangana,Karimnagar,Karimnagar,Bitter gourd,Bitter Gourd,FAQ,30/09/2024,3000,5000,4000
+Telangana,Karimnagar,Karimnagar,Brinjal,Brinjal,FAQ,30/09/2024,3000,3500,3250
+Telangana,Karimnagar,Manthani,Paddy(Dhan)(Basmati),1121,FAQ,30/09/2024,2203,2203,2203
+Telangana,Khammam,Khammam,Green Gram (Moong)(Whole),Local,FAQ,30/09/2024,4000,7300,7300
+Telangana,Khammam,Sattupalli,Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2100,2300,2200
+Telangana,Khammam,Wyra,Paddy(Dhan)(Common),Swarna Masuri (New),FAQ,30/09/2024,2183,2203,2193
+Telangana,Mahbubnagar,Gadwal,Castor Seed,Other,FAQ,30/09/2024,4000,6056,6046
+Telangana,Mahbubnagar,Mahbubnagar,Maize,Deshi Red,FAQ,30/09/2024,1522,2349,2349
+Telangana,Nalgonda,Huzurnagar,Paddy(Dhan)(Common),B P T,FAQ,30/09/2024,2320,2320,2320
+Telangana,Nalgonda,Tirumalagiri,Maize,Local,FAQ,30/09/2024,2059,2229,2229
+Telangana,Nalgonda,Tirumalagiri,Paddy(Dhan)(Common),Samba Masuri,FAQ,30/09/2024,2203,2203,2203
+Telangana,Ranga Reddy,Chevella,Brinjal,Other,FAQ,30/09/2024,2000,2000,2000
+Telangana,Ranga Reddy,Chevella,Green Chilli,Green Chilly,FAQ,30/09/2024,2000,2000,2000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Carrot,Carrot,FAQ,30/09/2024,4000,4000,4000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Potato,(Red Nanital),FAQ,30/09/2024,4000,4000,4000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Ridgeguard(Tori),Other,FAQ,30/09/2024,3500,3500,3500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Yam (Ratalu),Other,FAQ,30/09/2024,5500,5500,5500
+Telangana,Ranga Reddy,Tanduru,Maize,Local,FAQ,30/09/2024,2659,2659,2659
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Brinjal,Brinjal,FAQ,30/09/2024,4400,4800,4600
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Indian Beans (Seam),Indian Beans (Seam),FAQ,30/09/2024,5200,6000,5600
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Onion,Big,FAQ,30/09/2024,6000,6600,6400
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Potato,Potato,FAQ,30/09/2024,4000,4500,4400
+Telangana,Warangal,Warangal,Apple,Simla,Small,30/09/2024,13000,13000,13000
+Telangana,Warangal,Warangal,Beetroot,Beetroot,FAQ,30/09/2024,2500,3000,2750
+Telangana,Warangal,Warangal,Cauliflower,Cauliflower,FAQ,30/09/2024,1600,2000,1800
+Telangana,Warangal,Warangal,French Beans (Frasbean),French Beans (Frasbean),FAQ,30/09/2024,5500,6000,5750
+Telangana,Warangal,Warangal,Orange,Orange,Small,30/09/2024,1500,1500,1500
+Telangana,Adilabad,Adilabad(Rythu Bazar),Green Chilli,Green Chilly,FAQ,30/09/2024,6000,6200,6000
+Telangana,Adilabad,Adilabad(Rythu Bazar),Tomato,Other,FAQ,30/09/2024,6000,6000,6000
+Telangana,Hyderabad,Gaddiannaram,Ber(Zizyphus/Borehannu),Ber(Zizyphus),Medium,30/09/2024,800,2150,1000
+Telangana,Hyderabad,Gaddiannaram,Chikoos(Sapota),Other,Medium,30/09/2024,3500,3500,3500
+Telangana,Hyderabad,Gaddiannaram,Grapes,White,Medium,30/09/2024,12500,18750,15000
+Telangana,Hyderabad,Gudimalkapur,Bitter gourd,Bitter Gourd,FAQ,30/09/2024,1500,3000,2000
+Telangana,Hyderabad,Gudimalkapur,Capsicum,Capsicum,FAQ,30/09/2024,2000,4000,2500
+Telangana,Hyderabad,Gudimalkapur,Drumstick,Drumstick,FAQ,30/09/2024,8000,9000,8000
+Telangana,Hyderabad,Mahboob Manison,Brinjal,Arkasheela Mattigulla,FAQ,30/09/2024,2000,3000,2500
+Telangana,Hyderabad,Mahboob Manison,Carrot,Carrot,FAQ,30/09/2024,3800,4000,3900
+Telangana,Hyderabad,Mahboob Manison,Dry Chillies,2nd Sort,FAQ,30/09/2024,6000,12000,9000
+Telangana,Karimnagar,Dharmaram,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2183,2183,2183
+Telangana,Karimnagar,Husnabad,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2300,2300,2300
+Telangana,Karimnagar,Huzzurabad,Paddy(Dhan)(Common),1001,FAQ,30/09/2024,2183,2183,2183
+Telangana,Karimnagar,Manakodur,Paddy(Dhan)(Common),I.R.-64,FAQ,30/09/2024,2183,2183,2183
+Telangana,Karimnagar,Manakodur,Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Karimnagar,Pudur,Maize,Local,FAQ,30/09/2024,2225,2225,2225
+Telangana,Khammam,Khammam,Dry Chillies,Talu,FAQ,30/09/2024,5000,9500,8200
+Telangana,Khammam,Madhira,Maize,Local,FAQ,30/09/2024,2300,2300,2300
+Telangana,Mahbubnagar,Achampet,Maize,Deshi Red,FAQ,30/09/2024,1800,2426,1800
+Telangana,Mahbubnagar,Badepalli,Castor Seed,Castor seed,FAQ,30/09/2024,5721,5721,5721
+Telangana,Mahbubnagar,Narayanpet,Jowar(Sorghum),Jowar ( White),FAQ,30/09/2024,3022,3022,3022
+Telangana,Mahbubnagar,Wanaparthy town,Groundnut,Local,FAQ,30/09/2024,4009,4009,4009
+Telangana,Nalgonda,Aler,Arhar (Tur/Red Gram)(Whole),777 New Ind,FAQ,30/09/2024,7000,7000,7000
+Telangana,Nalgonda,Devarkonda(Dindi),Paddy(Dhan)(Common),MTU-1010,FAQ,30/09/2024,2203,2203,2203
+Telangana,Nalgonda,Suryapeta,Green Gram (Moong)(Whole),Local,FAQ,30/09/2024,2502,7529,6602
+Telangana,Nalgonda,Suryapeta,Paddy(Dhan)(Common),I.R. 64,FAQ,30/09/2024,1876,2086,2086
+Telangana,Ranga Reddy,Chevella,Cauliflower,African Sarson,FAQ,30/09/2024,1500,1500,1500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Cabbage,Cabbage,FAQ,30/09/2024,1900,1900,1900
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Cauliflower,African Sarson,FAQ,30/09/2024,2300,2300,2300
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Cluster beans,Cluster Beans,FAQ,30/09/2024,3500,3500,3500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Onion,1st Sort,FAQ,30/09/2024,5000,5000,5000
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Tomato,Deshi,FAQ,30/09/2024,5500,5500,5500
+Telangana,Ranga Reddy,Mehndipatnam(Rythu Bazar),Tomato,Tomato,FAQ,30/09/2024,5500,5500,5500
+Telangana,Ranga Reddy,Tanduru,Black Gram Dal (Urd Dal),Black Gram Dal,FAQ,30/09/2024,4000,8227,5203
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Bottle gourd,Bottle Gourd,FAQ,30/09/2024,1400,1800,1600
+Telangana,Warangal,Hanmarkonda(Rythu Bazar),Carrot,Carrot,FAQ,30/09/2024,6400,6800,6600
+Telangana,Warangal,Warangal,Cabbage,Cabbage,FAQ,30/09/2024,1200,1600,1400
+Telangana,Warangal,Warangal,Cucumbar(Kheera),Cucumbar,FAQ,30/09/2024,1600,2000,1800
+Telangana,Warangal,Warangal,Green Chilli,Green Chilly,FAQ,30/09/2024,2000,2500,2250
+Telangana,Warangal,Warangal,Groundnut,Gungri (With Shell),FAQ,30/09/2024,3500,6000,5600
+Telangana,Warangal,Warangal,Papaya,Papaya,Medium,30/09/2024,2000,2000,2000
+Telangana,Warangal,Warangal,Potato,Potato,FAQ,30/09/2024,3000,3600,3300

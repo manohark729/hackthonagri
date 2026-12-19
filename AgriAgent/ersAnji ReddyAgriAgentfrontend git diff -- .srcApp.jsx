@@ -1,0 +1,67 @@
+warning: in the working copy of 'frontend/src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/frontend/src/App.jsx b/frontend/src/App.jsx[m
+[1mindex 9f53930a..14518b47 100644[m
+[1m--- a/frontend/src/App.jsx[m
+[1m+++ b/frontend/src/App.jsx[m
+[36m@@ -200,8 +200,24 @@[m [mfunction App() {[m
+     setFarmDataError('')[m
+ [m
+     try {[m
+[31m-      const data = await getMarket(marketCommodity, marketState)[m
+[31m-      setMarketData(data)[m
+[32m+[m[32m      const marketQueryCommodity = marketCommodity.includes('??') ? 'Tomato' : marketCommodity.includes('?????') ? 'Potato' : marketCommodity.includes('?????') ? 'Maize' : marketCommodity.includes('??') ? 'Tomato' : marketCommodity.includes('???') ? 'Potato' : marketCommodity; const data = await getMarket(marketQueryCommodity, marketState)[m
+[32m+[m
+[32m+[m[32m      if (!data || !data.records_found) {[m
+[32m+[m[32m        setMarketData(null)[m
+[32m+[m[32m        setFarmDataError('No market price data found for this crop.')[m
+[32m+[m[32m        return[m
+[32m+[m[32m      }[m
+[32m+[m
+[32m+[m[32m      setMarketData({[m
+[32m+[m[32m        commodity: data.commodity || marketCommodity,[m
+[32m+[m[32m        state: data.state || marketState,[m
+[32m+[m[32m        market: data.market || 'N/A',[m
+[32m+[m[32m        modal_price_average: data.modal_price_average ?? 'N/A',[m
+[32m+[m[32m        modal_price_min: data.modal_price_min ?? 'N/A',[m
+[32m+[m[32m        modal_price_max: data.modal_price_max ?? 'N/A',[m
+[32m+[m[32m        trend: data.trend || 'N/A',[m
+[32m+[m[32m        latest_arrival_date: data.latest_arrival_date || 'N/A',[m
+[32m+[m[32m      })[m
+     } catch (error) {[m
+       console.error('Market error:', error)[m
+       setFarmDataError('Unable to load market data.')[m
+[36m@@ -225,7 +241,7 @@[m [mfunction App() {[m
+     formData.append('language', language)[m
+ [m
+     try {[m
+[31m-      const response = await fetch('http://localhost:8000/api/crop/analyze', {[m
+[32m+[m[32m      const response = await fetch('https://musananjireddy--agrisethu-crop-ai-api.modal.run/api/crop/analyze', {[m
+         method: 'POST',[m
+         body: formData,[m
+       })[m
+[36m@@ -240,7 +256,8 @@[m [mfunction App() {[m
+       const cropMatch = analysisText.match(/^(?:Crop|పంట|फसल)\s*:\s*(.+)$/im)[m
+       if (cropMatch) {[m
+         const detectedCrop = cropMatch[1].replace(/\*\*/g, '').trim()[m
+[31m-        setMarketCommodity(detectedCrop)[m
+[32m+[m[32m        const marketCrop = { '?????': 'Tomato', '?????': 'Tomato' }[detectedCrop] || detectedCrop[m
+[32m+[m[32m        setMarketCommodity(marketCrop)[m
+       }[m
+ [m
+       setMarketData(null)[m
+[36m@@ -772,6 +789,15 @@[m [mexport default App[m
+ [m
+ [m
+ [m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+[41m+[m
+ [m
+ [m
+ [m

@@ -1,0 +1,17 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+fastapi
+uvicorn[standard]
+python-multipart
+Flask==3.0.3
+python-dotenv
+google-genai
+pydantic
+torch==2.10.0
+torchvision==0.25.0
+timm
+Pillow
+safetensors
+huggingface-hub
+openai

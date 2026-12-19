@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800" role="img" aria-labelledby="title desc">
+  <title id="title">AgriSethu system architecture</title>
+  <desc id="desc">The React browser app connects to local or Modal APIs, which connect to Agmarknet, OpenWeather, Hugging Face, Azure Speech, and Gemini.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#62748a"/>
+    </marker>
+    <style>
+      .bg { fill: #f5f8fc; }
+      .title { font: 700 28px Arial, sans-serif; fill: #17324d; }
+      .col { font: 700 16px Arial, sans-serif; letter-spacing: 1px; fill: #52657a; }
+      .box { stroke-width: 2; rx: 16; }
+      .browser { fill: #e8f2ff; stroke: #4a83c4; }
+      .api { fill: #e9f7f0; stroke: #48a078; }
+      .local { fill: #fff5df; stroke: #ce9c39; }
+      .provider { fill: #f1edff; stroke: #8a71c5; }
+      .heading { font: 700 19px Arial, sans-serif; fill: #17324d; }
+      .body { font: 14px Arial, sans-serif; fill: #35485c; }
+      .small { font: 12px Arial, sans-serif; fill: #52657a; }
+      .line { fill: none; stroke: #62748a; stroke-width: 2.5; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 7 6; }
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="800"/>
+  <text class="title" x="48" y="46">AgriSethu — system architecture</text>
+  <text class="col" x="48" y="82">BROWSER</text>
+  <text class="col" x="475" y="82">APP SERVICES</text>
+  <text class="col" x="1030" y="82">DATA / AI PROVIDERS</text>
+
+  <rect class="box browser" x="40" y="105" width="330" height="640"/>
+  <text class="heading" x="64" y="145">React + Vite dashboard</text>
+  <text class="body" x="64" y="176">backend/frontend/src/App.jsx</text>
+  <line x1="64" y1="195" x2="346" y2="195" stroke="#bfd3e8"/>
+  <text class="heading" x="64" y="235">Weather</text>
+  <text class="body" x="64" y="259">Browser location permission</text>
+  <text class="body" x="64" y="280">Latitude + longitude</text>
+  <text class="heading" x="64" y="335">Market prices</text>
+  <text class="body" x="64" y="359">Crop + Telangana state</text>
+  <text class="body" x="64" y="380">Latest report date + source</text>
+  <text class="heading" x="64" y="435">Crop analysis + speech</text>
+  <text class="body" x="64" y="459">Image + selected language</text>
+  <text class="body" x="64" y="480">English / Telugu / Hindi</text>
+  <text class="heading" x="64" y="535">Farmer chatbot</text>
+  <text class="body" x="64" y="559">Hosted page in an iframe</text>
+  <text class="heading" x="64" y="625">Local dev routing</text>
+  <text class="body" x="64" y="649">Market uses FastAPI :8000</text>
+  <text class="body" x="64" y="670">Other features use hosted URLs</text>
+  <text class="small" x="64" y="710">Production market requests use Modal instead.</text>
+
+  <rect class="box api" x="460" y="105" width="420" height="145"/>
+  <text class="heading" x="485" y="145">Modal Farm API</text>
+  <text class="body" x="485" y="174">Weather: /weather</text>
+  <text class="body" x="485" y="198">Production market: /market</text>
+  <text class="small" x="485" y="224">Flask agents mounted in a FastAPI ASGI app</text>
+
+  <rect class="box local" x="460" y="290" width="420" height="125"/>
+  <text class="heading" x="485" y="330">Local FastAPI — development</text>
+  <text class="body" x="485" y="359">GET /api/market</text>
+  <text class="small" x="485" y="387">backend/main.py -> market agent</text>
+
+  <rect class="box api" x="460" y="455" width="420" height="145"/>
+  <text class="heading" x="485" y="495">Modal Crop AI API</text>
+  <text class="body" x="485" y="524">POST /api/crop/analyze</text>
+  <text class="body" x="485" y="548">POST /api/tts/{language}</text>
+  <text class="small" x="485" y="575">Image diagnosis and Telugu/Hindi audio</text>
+
+  <rect class="box api" x="460" y="640" width="420" height="105"/>
+  <text class="heading" x="485" y="680">Hosted chatbot page</text>
+  <text class="body" x="485" y="709">Vercel iframe; language passed in URL</text>
+
+  <rect class="box provider" x="1030" y="105" width="370" height="145"/>
+  <text class="heading" x="1055" y="145">Weather data</text>
+  <text class="body" x="1055" y="174">OpenWeather current + forecast</text>
+  <text class="body" x="1055" y="198">NASA POWER fallback</text>
+
+  <rect class="box provider" x="1030" y="290" width="370" height="125"/>
+  <text class="heading" x="1055" y="330">Agmarknet 2.0</text>
+  <text class="body" x="1055" y="359">Last-week market prices</text>
+  <text class="small" x="1055" y="387">No data.gov.in key; reports may lag today</text>
+
+  <rect class="box provider" x="1030" y="455" width="370" height="145"/>
+  <text class="heading" x="1055" y="495">Crop and speech providers</text>
+  <text class="body" x="1055" y="524">Hugging Face model + Qwen router</text>
+  <text class="body" x="1055" y="548">Azure Speech (Telugu / Hindi)</text>
+  <text class="small" x="1055" y="575">Browser speech is the frontend fallback</text>
+
+  <rect class="box provider" x="1030" y="640" width="370" height="105"/>
+  <text class="heading" x="1055" y="680">Gemini</text>
+  <text class="body" x="1055" y="709">Used by the hosted chatbot service</text>
+
+  <path class="line" d="M370 245 H420 V175 H460"/>
+  <text class="small" x="385" y="220">Weather</text>
+  <path class="line dashed" d="M370 355 H460"/>
+  <text class="small" x="380" y="345">Dev market</text>
+  <path class="line" d="M370 465 H410 V520 H460"/>
+  <text class="small" x="378" y="450">Crop / TTS</text>
+  <path class="line" d="M370 555 H420 V690 H460"/>
+  <text class="small" x="380" y="545">Chat</text>
+
+  <path class="line" d="M880 175 H1030"/>
+  <path class="line" d="M880 355 H1030"/>
+  <path class="line" d="M880 215 H955 V320 H1030"/>
+  <text class="small" x="891" y="252">Prod market</text>
+  <path class="line" d="M880 525 H1030"/>
+  <path class="line" d="M880 690 H1030"/>
+</svg>

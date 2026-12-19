@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="940" viewBox="0 0 1540 940" role="img" aria-labelledby="title desc">
+  <title id="title">AgriSethu feature flows</title>
+  <desc id="desc">Five swimlanes show the weather, market, crop analysis, speech, and chatbot request paths from the UI through services to returned output.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#62748a"/>
+    </marker>
+    <style>
+      .bg { fill: #f7f9fc; }
+      .title { font: 700 28px Arial, sans-serif; fill: #17324d; }
+      .head { font: 700 14px Arial, sans-serif; letter-spacing: .8px; fill: #53677d; }
+      .lane { fill: #fff; stroke: #d7e0ea; stroke-width: 1.5; rx: 16; }
+      .box { stroke-width: 2; rx: 12; }
+      .blue { fill: #e8f2ff; stroke: #4a83c4; }
+      .green { fill: #e9f7f0; stroke: #48a078; }
+      .gold { fill: #fff5df; stroke: #ce9c39; }
+      .purple { fill: #f1edff; stroke: #8a71c5; }
+      .teal { fill: #e5f6f7; stroke: #399aa3; }
+      .label { font: 700 15px Arial, sans-serif; fill: #17324d; }
+      .body { font: 13px Arial, sans-serif; fill: #35485c; }
+      .arrow { fill: none; stroke: #62748a; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1540" height="940"/>
+  <text class="title" x="40" y="46">AgriSethu — feature request flows</text>
+  <text class="head" x="56" y="88">USER ACTION</text>
+  <text class="head" x="356" y="88">BROWSER / REQUEST</text>
+  <text class="head" x="656" y="88">APP SERVICE</text>
+  <text class="head" x="956" y="88">DATA / MODEL PROVIDER</text>
+  <text class="head" x="1256" y="88">RESULT</text>
+
+  <rect class="lane" x="30" y="105" width="1480" height="145"/>
+  <rect class="lane" x="30" y="265" width="1480" height="145"/>
+  <rect class="lane" x="30" y="425" width="1480" height="145"/>
+  <rect class="lane" x="30" y="585" width="1480" height="145"/>
+  <rect class="lane" x="30" y="745" width="1480" height="145"/>
+
+  <rect class="box blue" x="50" y="130" width="250" height="95"/>
+  <text class="label" x="68" y="162">Weather card</text>
+  <text class="body" x="68" y="187">Allow browser location</text>
+  <path class="arrow" d="M300 177 H330"/>
+  <rect class="box blue" x="350" y="130" width="250" height="95"/>
+  <text class="label" x="368" y="162">Coordinates</text>
+  <text class="body" x="368" y="187">Latitude + longitude</text>
+  <path class="arrow" d="M600 177 H630"/>
+  <rect class="box blue" x="650" y="130" width="250" height="95"/>
+  <text class="label" x="668" y="162">Modal Farm API</text>
+  <text class="body" x="668" y="187">GET /weather</text>
+  <path class="arrow" d="M900 177 H930"/>
+  <rect class="box blue" x="950" y="130" width="250" height="95"/>
+  <text class="label" x="968" y="162">Weather providers</text>
+  <text class="body" x="968" y="187">OpenWeather; NASA fallback</text>
+  <path class="arrow" d="M1200 177 H1230"/>
+  <rect class="box blue" x="1250" y="130" width="230" height="95"/>
+  <text class="label" x="1268" y="162">Weather panel</text>
+  <text class="body" x="1268" y="187">Conditions + forecast</text>
+
+  <rect class="box green" x="50" y="290" width="250" height="95"/>
+  <text class="label" x="68" y="322">Market Prices card</text>
+  <text class="body" x="68" y="347">Crop + Telangana</text>
+  <path class="arrow" d="M300 337 H330"/>
+  <rect class="box green" x="350" y="290" width="250" height="95"/>
+  <text class="label" x="368" y="322">Route by environment</text>
+  <text class="body" x="368" y="347">Dev: FastAPI / Prod: Modal</text>
+  <path class="arrow" d="M600 337 H630"/>
+  <rect class="box green" x="650" y="290" width="250" height="95"/>
+  <text class="label" x="668" y="322">Market agent</text>
+  <text class="body" x="668" y="347">Query + normalize latest rows</text>
+  <path class="arrow" d="M900 337 H930"/>
+  <rect class="box green" x="950" y="290" width="250" height="95"/>
+  <text class="label" x="968" y="322">Agmarknet 2.0</text>
+  <text class="body" x="968" y="347">Weekly report; NR is skipped</text>
+  <path class="arrow" d="M1200 337 H1230"/>
+  <rect class="box green" x="1250" y="290" width="230" height="95"/>
+  <text class="label" x="1268" y="322">Market panel</text>
+  <text class="body" x="1268" y="347">Price + source report date</text>
+
+  <rect class="box gold" x="50" y="450" width="250" height="95"/>
+  <text class="label" x="68" y="482">Upload crop photo</text>
+  <text class="body" x="68" y="507">Choose language</text>
+  <path class="arrow" d="M300 497 H330"/>
+  <rect class="box gold" x="350" y="450" width="250" height="95"/>
+  <text class="label" x="368" y="482">Multipart request</text>
+  <text class="body" x="368" y="507">POST /api/crop/analyze</text>
+  <path class="arrow" d="M600 497 H630"/>
+  <rect class="box gold" x="650" y="450" width="250" height="95"/>
+  <text class="label" x="668" y="482">Modal Crop API</text>
+  <text class="body" x="668" y="507">Plant check + NFNet classifier</text>
+  <path class="arrow" d="M900 497 H930"/>
+  <rect class="box gold" x="950" y="450" width="250" height="95"/>
+  <text class="label" x="968" y="482">Hugging Face / Qwen</text>
+  <text class="body" x="968" y="507">Explanation or local fallback</text>
+  <path class="arrow" d="M1200 497 H1230"/>
+  <rect class="box gold" x="1250" y="450" width="230" height="95"/>
+  <text class="label" x="1268" y="482">Crop result</text>
+  <text class="body" x="1268" y="507">Diagnosis + actions</text>
+
+  <rect class="box purple" x="50" y="610" width="250" height="95"/>
+  <text class="label" x="68" y="642">Listen to result</text>
+  <text class="body" x="68" y="667">Pause / resume / restart</text>
+  <path class="arrow" d="M300 657 H330"/>
+  <rect class="box purple" x="350" y="610" width="250" height="95"/>
+  <text class="label" x="368" y="642">Select speech path</text>
+  <text class="body" x="368" y="667">English browser; te/hi API</text>
+  <path class="arrow" d="M600 657 H630"/>
+  <rect class="box purple" x="650" y="610" width="250" height="95"/>
+  <text class="label" x="668" y="642">Modal TTS endpoint</text>
+  <text class="body" x="668" y="667">POST /api/tts/{language}</text>
+  <path class="arrow" d="M900 657 H930"/>
+  <rect class="box purple" x="950" y="610" width="250" height="95"/>
+  <text class="label" x="968" y="642">Azure Speech</text>
+  <text class="body" x="968" y="667">Browser speech on failure</text>
+  <path class="arrow" d="M1200 657 H1230"/>
+  <rect class="box purple" x="1250" y="610" width="230" height="95"/>
+  <text class="label" x="1268" y="642">Audio playback</text>
+  <text class="body" x="1268" y="667">Frontend controls audio</text>
+
+  <rect class="box teal" x="50" y="770" width="250" height="95"/>
+  <text class="label" x="68" y="802">Farmer Chat</text>
+  <text class="body" x="68" y="827">Choose en / te / hi</text>
+  <path class="arrow" d="M300 817 H330"/>
+  <rect class="box teal" x="350" y="770" width="250" height="95"/>
+  <text class="label" x="368" y="802">Hosted iframe</text>
+  <text class="body" x="368" y="827">URL includes ?lang=</text>
+  <path class="arrow" d="M600 817 H630"/>
+  <rect class="box teal" x="650" y="770" width="250" height="95"/>
+  <text class="label" x="668" y="802">Vercel chatbot</text>
+  <text class="body" x="668" y="827">Separately hosted service</text>
+  <path class="arrow" d="M900 817 H930"/>
+  <rect class="box teal" x="950" y="770" width="250" height="95"/>
+  <text class="label" x="968" y="802">Gemini API</text>
+  <text class="body" x="968" y="827">Chat response generation</text>
+  <path class="arrow" d="M1200 817 H1230"/>
+  <rect class="box teal" x="1250" y="770" width="230" height="95"/>
+  <text class="label" x="1268" y="802">Chat reply</text>
+  <text class="body" x="1268" y="827">Rendered inside iframe</text>
+</svg>
